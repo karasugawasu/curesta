@@ -2,6 +2,32 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.5.24] - 2026-12-10
+
+### Security
+
+- Fix open redirect ([GHSA-38fc-4fgh-83hr](https://github.com/mastodon/mastodon/security/advisories/GHSA-38fc-4fgh-83hr), #42218 by @ClearlyClaire)
+- Update dependencies
+
+### Addded
+
+- Add vendored file for VCDI 2.0 JSON-LD context (#42144 by @ClearlyClaire)
+
+### Fixed
+
+- Fix non-functional users being allowed to change quote interaction policies and revoke existing quotes (#42215 and #42231 by @ClearlyClaire and @RealThanhNguyxn)
+
+## [4.5.23] - 2026-12-02
+
+### Security
+
+- Fix LD-Signature verification bypass ([GHSA-5j82-r5fw-73xp](https://github.com/mastodon/mastodon/security/advisories/GHSA-5j82-r5fw-73xp))
+
+### Fixed
+
+- Fix trend FASPs being notified of non-public posts (#41867 by @oneiros)
+- Fix remote profile fields being ignored when `attachment` is a single object (#41659 by @lazerg)
+
 ## [4.5.22] - 2026-11-19
 
 ### Security
